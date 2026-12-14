@@ -1,0 +1,18 @@
+{
+  "name": "qa-automation-lab7",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лабораторна робота №7. Складні сценарії взаємодії з інтерфейсом (Варіант 5)",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report",
+    "report:build": "node scripts/build-report.mjs && node scripts/generate-report.mjs",
+    "pdf": "node scripts/generate-report.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
